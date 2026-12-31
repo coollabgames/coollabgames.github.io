@@ -1,40 +1,146 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CoolLab Games</title>
-  <meta name="description" content="CoolLab Games — small indie studio. Makers of Tiny Dragons, an idle merge game about raising dragons.">
-  <style>
-    :root { color-scheme: dark; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-      background: radial-gradient(circle at 50% 20%, #2a1a10 0%, #14100f 60%, #0d0b0b 100%);
-      color: #f4e1ce; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { max-width: 520px; padding: 40px 28px; text-align: center; }
-    h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: .04em; color: #ffd48a; }
-    .tag { margin: 0 0 36px; color: #c0aba0; }
-    .game { padding: 22px 24px; border: 1px solid #8d653b66; border-radius: 22px; background: #201820e0; }
-    .game h2 { margin: 0 0 8px; font-size: 1.35rem; }
-    .game p { margin: 0 0 18px; color: #e2cfbe; line-height: 1.45; }
-    .btn { display: inline-block; padding: 12px 22px; border-radius: 14px; font-weight: 700;
-      color: #2a1200; text-decoration: none;
-      background: linear-gradient(#ffb347, #e65100); border: 2px solid #ffe08a; }
-    footer { margin-top: 36px; font-size: .85rem; color: #9a8a8a; }
-    footer a { color: #c0aba0; }
-  </style>
+<meta charset="utf-8">
+<title>CoolLab Games</title>
+<meta name="claude:search" content="Website of the indie game studio CoolLab Games. It presents five games, Tiny Dragons, Paint with Fire, Tiny Thieves, Bee Empire and Teacup Express, with their status, screenshots and links to Google Play and social channels. Bold slanted panels of game art, a studio landing page or portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CoolLab Games is a tiny indie game studio. Play Tiny Dragons on Google Play and see what we are making next: Paint with Fire, Tiny Thieves, Bee Empire and Teacup Express.">
+<meta name="theme-color" content="#00052f">
+<link rel="canonical" href="https://coollabgames.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CoolLab Games">
+<meta property="og:title" content="CoolLab Games">
+<meta property="og:description" content="Five games from one tiny studio. Tiny Dragons is out now on Google Play.">
+<meta property="og:url" content="https://coollabgames.github.io/">
+<meta property="og:image" content="https://coollabgames.github.io/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@CoolLabGames">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icon-48.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <main>
-    <h1>CoolLab Games</h1>
-    <p class="tag">A small indie studio making gentle games about growing things.</p>
-    <section class="game">
-      <h2>Tiny Dragons</h2>
-      <p>An idle merge game: hatch eggs, merge matching dragons into stronger ones, and watch your collection earn while you are away. Fire, ice and wind realms, each with its own rune.</p>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.tinydragons.game">Get it on Google Play</a>
-    </section>
-    <footer>
-      <a href="/privacy/">Privacy policy</a> · © CoolLab Games
-    </footer>
-  </main>
+<a class="skip" href="#games">Skip to the games</a>
+
+<header class="top">
+  <a class="brand" href="#top"><img src="assets/flask.webp" width="160" height="180" alt="">CoolLab Games</a>
+  <nav aria-label="Main">
+    <a href="#games">Games</a>
+    <a href="#studio">Studio</a>
+    <a href="#follow">Follow us</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="intro">
+    <h1>Five games from one tiny studio</h1>
+    <p>Tiny Dragons is out now on Google Play. Four more are on the way.</p>
+  </div>
+
+  <div class="panels" id="games">
+    <a class="p-dragons" href="#tiny-dragons"><img class="art" src="assets/dragons.webp" alt="" fetchpriority="high"><span><img src="assets/logo-dragons.webp" alt="Tiny Dragons"><b>Out now</b></span></a>
+    <a class="p-fire" href="#paint-with-fire"><img class="art" src="assets/fire.webp" alt=""><span><img src="assets/logo-fire.webp" alt="Tiny Dragons: Paint with Fire"><b>Coming 2027</b></span></a>
+    <a class="p-thieves" href="#tiny-thieves"><img class="art" src="assets/thieves.webp" alt=""><span><img src="assets/logo-thieves.webp" alt="Tiny Thieves"><b>In development</b></span></a>
+    <a class="p-bees" href="#bee-empire"><img class="art" src="assets/bees.webp" alt=""><span><img src="assets/logo-bees.webp" alt="Bee Empire"><b>In development</b></span></a>
+    <a class="p-teacup" href="#teacup-express"><img class="art" src="assets/teacup.webp" alt=""><span><strong>Teacup Express</strong><b>In concept</b></span></a>
+  </div>
+
+  <section class="dragons" id="tiny-dragons">
+    <img class="scene" src="assets/dragons.webp" width="2160" height="1040" alt="Three fire dragons side by side: a hatchling in its shell, a red youngster and a golden legend" loading="lazy">
+    <div class="wrap">
+      <div class="copy">
+        <h2><img src="assets/logo-dragons.webp" width="900" height="398" alt="Tiny Dragons"></h2>
+        <p class="facts"><span>Incremental, Merge, Casual</span><b class="out">Out now, September 2026</b></p>
+        <p class="lead">Drag two matching dragons together and they become the next, stronger one. Start with a glowing egg and raise legends of fire, ice, wind and earth.</p>
+        <p>There are 84 dragons to discover. They keep earning coins while you are away, and you can play without internet. Free to play, with ads.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.tinydragons.game">Get it on Google Play</a>
+      </div>
+      <h3>Four worlds, four ways to merge</h3>
+      <ul class="worlds">
+        <li><img src="assets/world-fire.webp" width="600" height="1200" alt="The fire world board under a red volcanic sunset" loading="lazy"><h4>Fire</h4><p>Drag a dragon onto its twin.</p></li>
+        <li><img src="assets/world-ice.webp" width="600" height="1200" alt="The ice world board inside a frozen cathedral" loading="lazy"><h4>Ice</h4><p>Place twins across an empty cell.</p></li>
+        <li><img src="assets/world-wind.webp" width="600" height="1200" alt="The wind world board among floating arches" loading="lazy"><h4>Wind</h4><p>Swipe, and every dragon moves at once.</p></li>
+        <li><img src="assets/world-earth.webp" width="600" height="1200" alt="The earth world board in an overgrown canyon" loading="lazy"><h4>Earth</h4><p>Turn stone slabs until twins meet.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="fire" id="paint-with-fire">
+    <div class="wrap">
+      <div class="copy">
+        <h2><img src="assets/logo-fire.webp" width="900" height="377" alt="Tiny Dragons: Paint with Fire" loading="lazy"></h2>
+        <p class="facts"><span>Puzzle</span><b>In testing, coming 2027</b></p>
+        <p class="lead">Every painting is locked in ice. Send in the tiny dragons, melt it color by color and watch the picture wake up.</p>
+        <p>Each dragon breathes fire at the ice of its own color. There are only four branches to land on, so think ahead. No timers and no lives.</p>
+      </div>
+      <ol class="melt">
+        <li><img src="assets/paint-1.webp" width="600" height="1067" alt="A painting still covered in blue ice, with dragons waiting below" loading="lazy"><p>Frozen</p></li>
+        <li><img src="assets/paint-2.webp" width="600" height="1067" alt="Dragons melting the ice to reveal a peacock" loading="lazy"><p>Melting</p></li>
+        <li><img src="assets/paint-3.webp" width="600" height="1067" alt="A finished painting of a mouse with a lantern in a library" loading="lazy"><p>Awake</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="side thieves" id="tiny-thieves">
+    <img class="scene" src="assets/thieves.webp" width="1150" height="1040" alt="A hooded goblin tiptoes over a hill of gold with a full sack while a huge blue dragon sleeps behind it" loading="lazy">
+    <div class="wrap"><div class="copy">
+      <h2><img src="assets/logo-thieves.webp" width="494" height="233" alt="Tiny Thieves" loading="lazy"></h2>
+      <p class="facts"><span>Stealth, Heist</span><b>In development</b></p>
+      <p class="lead">One goblin, one sack and a mountain of gold. The dragon on top of it is asleep, for now.</p>
+      <p>Take one more thing, or leave with what you have?</p>
+    </div></div>
+  </section>
+
+  <section class="side flip bees" id="bee-empire">
+    <img class="scene" src="assets/bees.webp" width="1180" height="920" alt="A queen bee surrounded by workers on golden honeycomb" loading="lazy">
+    <div class="wrap"><div class="copy">
+      <h2><img src="assets/logo-bees.webp" width="800" height="506" alt="Bee Empire" loading="lazy"></h2>
+      <p class="facts"><span>Strategy</span><b>In development for Android</b></p>
+      <p class="lead">Lightning burns down the old oak. About 500 bees escape with one old queen, and she has 45 days left.</p>
+      <p>Raise the next queen and rebuild the hive in a hollow tree.</p>
+      <p class="links"><a class="btn" href="https://www.youtube.com/watch?v=02uUpu5Egto">Watch the opening</a><a href="https://www.youtube.com/watch?v=ff5GZGdF36A">Hear 60,000 bees</a></p>
+    </div></div>
+  </section>
+
+  <section class="side teacup" id="teacup-express">
+    <img class="scene" src="assets/teacup.webp" width="1180" height="856" alt="A small steam engine on an old map of Europe, beside a cup of tea and a warm lamp" loading="lazy">
+    <div class="wrap"><div class="copy">
+      <h2>Teacup Express</h2>
+      <p class="facts"><span>Board game</span><b>In concept</b></p>
+      <p class="lead">Friends lay railways across Europe around one cozy table, with tea.</p>
+      <p>It is still an idea on paper. We will show more once there is something to play.</p>
+    </div></div>
+  </section>
+
+  <section class="studio" id="studio">
+    <div class="wrap">
+      <img src="assets/studio.webp" width="900" height="900" alt="The CoolLab Games logo: a glass flask shaped like the letter C, full of glowing blue liquid" loading="lazy">
+      <div class="copy">
+        <h2>A tiny lab for games</h2>
+        <p class="lead">CoolLab Games is a tiny indie studio. We make mobile games, and each one gets a world and rules of its own.</p>
+        <p>We share how they come together as we go: first sketches, new sounds, things that changed along the way.</p>
+        <h3 id="follow">Follow the work</h3>
+        <ul class="social">
+          <li><a href="https://www.youtube.com/@coollabgames">YouTube</a></li>
+          <li><a href="https://www.tiktok.com/@coollabgames">TikTok</a></li>
+          <li><a href="https://www.instagram.com/coollabgames/">Instagram</a></li>
+          <li><a href="https://x.com/CoolLabGames">X</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61598043281464">Facebook</a></li>
+        </ul>
+        <p>Questions or press: <a href="mailto:coollabgames@gmail.com">coollabgames@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© CoolLab Games</span>
+  <a href="https://coollabgames.github.io/privacy/">Tiny Dragons privacy policy</a>
+  <a href="https://coollabgames.github.io/paint-with-fire/privacy/">Paint with Fire privacy policy</a>
+</footer>
 </body>
 </html>
