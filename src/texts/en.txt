@@ -42,7 +42,8 @@ tt_lead: One goblin, one sack and a mountain of gold. The dragon on top of it is
 tt_text: Take one more thing, or leave with what you have?
 tt_1: Dig while it snores
 tt_2: Freeze when it looks
-tt_3: One coin too many
+tt_3: Run with the sack
+tt_4: Count your loot
 be_alt: A queen bee surrounded by workers on golden honeycomb
 be_lead: Lightning burns down the old oak. About 500 bees escape with one old queen, and she has 45 days left.
 be_text: Raise the next queen and rebuild the hive in a hollow tree.

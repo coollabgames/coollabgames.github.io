@@ -42,7 +42,8 @@ tt_lead: Ein Goblin, ein Sack und ein Berg aus Gold. Der Drache darauf schläft.
 tt_text: Nimmst du noch ein Stück mit oder gehst du mit dem, was du hast?
 tt_1: Grab, solange er schnarcht
 tt_2: Erstarre, wenn er schaut
-tt_3: Eine Münze zu viel
+tt_3: Flieh mit dem Sack
+tt_4: Zähl deine Beute
 be_alt: Eine Bienenkönigin umringt von Arbeiterinnen auf goldenen Waben
 be_lead: Ein Blitz brennt die alte Eiche nieder. Rund 500 Bienen entkommen mit einer alten Königin, der noch 45 Tage bleiben.
 be_text: Zieh die nächste Königin heran und bau den Stock in einem hohlen Baum wieder auf.

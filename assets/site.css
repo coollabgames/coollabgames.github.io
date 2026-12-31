@@ -4,11 +4,11 @@
 @font-face{font-family:Nunito;src:url(nunito.woff2?v=643cc261) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+400-4FF,U+2116}
 @font-face{font-family:NunitoLatin;src:url(nunito-latin.woff2?v=4e3a6920) format("woff2");font-weight:200 1000;font-display:swap}
 @font-face{font-family:Baloo;src:url(baloo.woff2?v=381f2088) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+600-6FF,U+200C-200F}
-@font-face{font-family:Rounded;src:url(ja.woff2?v=dc18c52c) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Rounded;src:url(ja-bold.woff2?v=1c43f419) format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:Jua;font-weight:300 800;src:url(ko-bold.woff2?v=97b5046f) format("woff2");font-display:swap}
-@font-face{font-family:KR;src:url(ko.woff2?v=6fe0927d) format("woff2");font-weight:400 700;font-display:swap}
-@font-face{font-family:SC;src:url(zh.woff2?v=99fe91d2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:Rounded;src:url(ja.woff2?v=0a291047) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Rounded;src:url(ja-bold.woff2?v=60704bf6) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Jua;font-weight:300 800;src:url(ko-bold.woff2?v=900bfe30) format("woff2");font-display:swap}
+@font-face{font-family:KR;src:url(ko.woff2?v=caaf480a) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:SC;src:url(zh.woff2?v=3e4e9fd4) format("woff2");font-weight:400 800;font-display:swap}
 
 :root{--navy:#00052f;--seam:clamp(20px,4vw,64px);--gut:max(5vw,18px);--accent:#7fd4ff;--start:left;--in:90deg;--out:270deg;--head:Fredoka,Nunito,Baloo;--text:Figtree,Nunito,Baloo}
 :lang(ru),:lang(pl),:lang(tr){--head:NunitoLatin,Nunito}

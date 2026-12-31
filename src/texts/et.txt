@@ -42,7 +42,8 @@ tt_lead: Üks goblin, üks kott ja mägi kulda. Draakon selle otsas magab. Esial
 tt_text: Kas võtta veel üks asi või lahkuda sellega, mis käes?
 tt_1: Kaeva, kuni ta norskab
 tt_2: Tardu, kui ta vaatab
-tt_3: Üks münt liiga palju
+tt_3: Põgene kotiga
+tt_4: Loe saak üle
 be_alt: Mesilasema töömesilaste keskel kuldsetel kärgedel
 be_lead: Välk põletab vana tamme maha. Umbes 500 mesilast pääseb koos vana mesilasemaga, kellel on jäänud 45 päeva.
 be_text: Kasvata uus mesilasema ja ehita taru puuõõnes uuesti üles.

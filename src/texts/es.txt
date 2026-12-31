@@ -42,7 +42,8 @@ tt_lead: Un goblin, un saco y una montaña de oro. El dragón que hay encima est
 tt_text: ¿Te llevas una cosa más o te vas con lo que tienes?
 tt_1: Cava mientras ronca
 tt_2: Quieto si te mira
-tt_3: Una moneda de más
+tt_3: Huye con el saco
+tt_4: Cuenta tu botín
 be_alt: Una abeja reina rodeada de obreras sobre un panal dorado
 be_lead: Un rayo quema el viejo roble. Unas 500 abejas escapan con una reina anciana a la que le quedan 45 días.
 be_text: Cría a la próxima reina y reconstruye la colmena en el hueco de un árbol.

@@ -42,7 +42,8 @@ tt_lead: Un gobelin, un sac et une montagne d'or. Le dragon couché dessus dort.
 tt_text: Prendre encore un objet, ou partir avec ce que tu as ?
 tt_1: Creuse tant qu'il ronfle
 tt_2: Fige-toi quand il regarde
-tt_3: Une pièce de trop
+tt_3: Fuis avec le sac
+tt_4: Compte ton butin
 be_alt: Une reine des abeilles entourée d'ouvrières sur des rayons dorés
 be_lead: La foudre brûle le vieux chêne. Environ 500 abeilles s'échappent avec une vieille reine à qui il reste 45 jours.
 be_text: Élève la prochaine reine et rebâtis la ruche dans un arbre creux.

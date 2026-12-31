@@ -42,7 +42,8 @@ tt_lead: Um goblin, um saco e uma montanha de ouro. O dragão em cima dela está
 tt_text: Pegar mais uma coisa ou sair com o que já tem?
 tt_1: Cave enquanto ele ronca
 tt_2: Congele quando ele olhar
-tt_3: Uma moeda a mais
+tt_3: Fuja com o saco
+tt_4: Conte o que levou
 be_alt: Uma abelha-rainha cercada de operárias em um favo dourado
 be_lead: Um raio queima o velho carvalho. Cerca de 500 abelhas escapam com uma rainha idosa, que só tem mais 45 dias.
 be_text: Crie a próxima rainha e reconstrua a colmeia no oco de uma árvore.

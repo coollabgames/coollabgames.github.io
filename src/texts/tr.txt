@@ -42,7 +42,8 @@ tt_lead: Bir goblin, bir çuval ve bir altın dağı. Üstündeki ejderha uyuyor
 tt_text: Bir parça daha mı alırsın, yoksa elindekiyle mi gidersin?
 tt_1: O horlarken kaz
 tt_2: Bakınca donakal
-tt_3: Bir altın fazla
+tt_3: Çuvalla kaç
+tt_4: Ganimetini say
 be_alt: Altın renkli peteklerin üzerinde işçi arılarla çevrili bir kraliçe arı
 be_lead: Yıldırım yaşlı meşeyi yakar. Yaklaşık 500 arı, 45 günü kalan yaşlı bir kraliçeyle kaçar.
 be_text: Sıradaki kraliçeyi yetiştir ve kovanı bir ağaç kovuğunda yeniden kur.

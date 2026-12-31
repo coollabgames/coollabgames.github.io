@@ -42,7 +42,8 @@ tt_lead: Un goblin, un sacco e una montagna d'oro. Il drago che ci sta sopra dor
 tt_text: Prendi ancora una cosa o te ne vai con quello che hai?
 tt_1: Scava mentre russa
 tt_2: Fermo quando guarda
-tt_3: Una moneta di troppo
+tt_3: Scappa con il sacco
+tt_4: Conta il bottino
 be_alt: Un'ape regina circondata dalle operaie su un favo dorato
 be_lead: Un fulmine brucia la vecchia quercia. Circa 500 api si salvano con una regina anziana, a cui restano 45 giorni.
 be_text: Alleva la prossima regina e ricostruisci l'alveare nella cavità di un albero.

@@ -42,7 +42,8 @@ tt_lead: Jeden goblin, jeden worek i góra złota. Smok na jej szczycie śpi. Na
 tt_text: Wziąć jeszcze jedną rzecz czy wyjść z tym, co już masz?
 tt_1: Kop, póki chrapie
 tt_2: Zastygnij, gdy patrzy
-tt_3: O jedną monetę za dużo
+tt_3: Uciekaj z workiem
+tt_4: Policz łupy
 be_alt: Królowa pszczół otoczona robotnicami na złotych plastrach
 be_lead: Piorun spala stary dąb. Około 500 pszczół ucieka ze starą królową, której zostało 45 dni.
 be_text: Wychowaj następną królową i odbuduj ul w dziupli.
