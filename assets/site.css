@@ -27,10 +27,12 @@ nav a{padding:10px 0;text-decoration:none;font-weight:600}
 nav a:hover{text-decoration:underline}
 main{overflow-x:clip}
 .intro{padding:clamp(14px,2.4vw,34px) var(--gut) clamp(22px,3vw,40px);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 48px}
+.intro h1+p{margin-top:12px}
+.intro .btn{background:#ffb52e;color:#2b0d00}
 .intro p{font-size:clamp(17px,1.5vw,20px);padding-bottom:6px;text-wrap:balance}
 
 /* Slanted panels, the same cut as the studio's cover art */
-.panels{display:flex;height:clamp(420px,calc(100svh - 262px),700px);overflow:hidden;margin-inline:-5vw;background:#fff;gap:6px;border-block:6px solid #fff}
+.panels{display:flex;height:clamp(420px,calc(100svh - 275px),700px);overflow:hidden;margin-inline:-5vw;background:#fff;gap:6px;border-block:6px solid #fff}
 .panels a{position:relative;flex:1;overflow:hidden;transform:skewX(-6deg);transition:flex-grow .45s cubic-bezier(.2,.7,.2,1);text-decoration:none;background:#000}
 .panels .p-dragons,.panels .p-teacup{flex-grow:1.55}
 .panels a:hover,.panels a:focus-visible{flex-grow:1.9}
