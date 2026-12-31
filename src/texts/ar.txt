@@ -63,3 +63,7 @@ lab_text: نشارككم كيف تولد ألعابنا خطوة بخطوة: ا�
 follow: تابع عملنا
 contact: للأسئلة والصحافة:
 privacy: سياسة الخصوصية
+flags: لغات اللعبة
+flags_note: الرمادية مخطط لها
+lang_ready: جاهزة
+lang_planned: مخطط لها

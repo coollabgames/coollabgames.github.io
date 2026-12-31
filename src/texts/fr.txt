@@ -63,3 +63,7 @@ lab_text: Nous racontons leur naissance au fur et à mesure : premiers croquis, 
 follow: Suis notre travail
 contact: Questions ou presse :
 privacy: Politique de confidentialité
+flags: Langues du jeu
+flags_note: en gris, celles à venir
+lang_ready: prête
+lang_planned: à venir

@@ -63,3 +63,7 @@ lab_text: Vamos contando cómo nacen: los primeros bocetos, los sonidos nuevos y
 follow: Sigue nuestro trabajo
 contact: Preguntas o prensa:
 privacy: Política de privacidad
+flags: Idiomas del juego
+flags_note: los grises están previstos
+lang_ready: listo
+lang_planned: previsto

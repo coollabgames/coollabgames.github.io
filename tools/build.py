@@ -17,6 +17,10 @@ LANGS = {
 }
 
 
+# Флаги под играми: порядок по английским названиям языков, один на всех страницах
+FLAGS = ["ar", "zh", "en", "et", "fr", "de", "it", "ja", "ko", "pl", "pt", "ru", "es", "tr"]
+
+
 def texts(code):
     lines = (ROOT / f"src/texts/{code}.txt").read_text("utf-8").splitlines()
     # Названия не должны разрываться на две строки
@@ -36,6 +40,7 @@ def main():
 
     template = (ROOT / "src/template.html").read_text("utf-8")
     games = json.loads((ROOT / "src/games.json").read_text("utf-8"))
+    names = json.loads((ROOT / "src/languages.json").read_text("utf-8"))
     path = lambda code: "" if code == "en" else f"{code}/"
     english = texts("en")
     alternates = "\n".join(f'<link rel="alternate" hreflang="{tag}" href="{SITE}{path(c)}">' for c, (tag, _) in LANGS.items())
@@ -57,6 +62,17 @@ def main():
                 return f'<b{cls}>{t[game.get("long", game["status"])]}</b>'
             if key == "store":
                 return f'\n        <a class="btn" href="{game["play"]}">{t["play"]}</a>' if game.get("play") else ""
+            if key == "flags":
+                ready = game["languages"]
+                if set(ready) - set(FLAGS):
+                    raise SystemExit(f"{arg}: нет флага для {set(ready) - set(FLAGS)}")
+                note = "" if len(ready) == len(FLAGS) else f' <span>({t["flags_note"]})</span>'
+                items = ""
+                for c in FLAGS:
+                    label = f'{names[code][c]}: {t["lang_ready" if c in ready else "lang_planned"]}'
+                    items += (f'<li><img{"" if c in ready else " class=soon"} src="{root}assets/flags/{c}.svg" '
+                              f'width="32" height="24" alt="{label}" title="{label}" loading="lazy"></li>')
+                return f'\n      <div class="langs-in"><p>{t["flags"]}{note}</p><ul>{items}</ul></div>'
             return page[key] if key in page else t[key]
 
         page = {

@@ -2,20 +2,25 @@
   "tiny-dragons": {
     "status": "out",
     "long": "out_long",
-    "play": "https://play.google.com/store/apps/details?id=com.tinydragons.game"
+    "play": "https://play.google.com/store/apps/details?id=com.tinydragons.game",
+    "languages": ["en", "ru"]
   },
   "paint-with-fire": {
     "status": "testing",
-    "long": "testing_long"
+    "long": "testing_long",
+    "languages": ["ar", "zh", "en", "et", "fr", "de", "it", "ja", "ko", "pl", "pt", "ru", "es", "tr"]
   },
   "tiny-thieves": {
-    "status": "dev"
+    "status": "dev",
+    "languages": ["en", "ru"]
   },
   "bee-empire": {
     "status": "dev",
-    "long": "dev_android_long"
+    "long": "dev_android_long",
+    "languages": ["en", "ru"]
   },
   "teacup-express": {
-    "status": "concept"
+    "status": "concept",
+    "languages": []
   }
 }

@@ -63,3 +63,7 @@ lab_text: 我们会随时分享游戏的诞生过程：最初的草图、新的�
 follow: 关注我们的进展
 contact: 咨询与媒体：
 privacy: 隐私政策
+flags: 游戏语言
+flags_note: 灰色为计划中
+lang_ready: 已支持
+lang_planned: 计划中

@@ -63,3 +63,7 @@ lab_text: Raccontiamo come nascono, passo dopo passo: i primi schizzi, i nuovi s
 follow: Segui il nostro lavoro
 contact: Domande o stampa:
 privacy: Informativa sulla privacy
+flags: Lingue del gioco
+flags_note: in grigio quelle previste
+lang_ready: pronta
+lang_planned: prevista

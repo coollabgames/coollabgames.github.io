@@ -63,3 +63,7 @@ lab_text: 最初のスケッチ、新しい音、途中で変わったことな�
 follow: 制作の様子を見る
 contact: お問い合わせ・取材:
 privacy: プライバシーポリシー
+flags: ゲームの対応言語
+flags_note: グレーは対応予定
+lang_ready: 対応済み
+lang_planned: 対応予定

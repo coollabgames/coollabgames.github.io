@@ -63,3 +63,7 @@ lab_text: Näitame jooksvalt, kuidas need sünnivad: esimesed visandid, uued hel
 follow: Jälgi meie tööd
 contact: Küsimused ja press:
 privacy: Privaatsuspoliitika
+flags: Mängu keeled
+flags_note: hallid on plaanis
+lang_ready: valmis
+lang_planned: plaanis

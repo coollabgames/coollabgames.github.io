@@ -63,3 +63,7 @@ lab_text: Mostramos como eles nascem ao longo do caminho: os primeiros esboços,
 follow: Acompanhe nosso trabalho
 contact: Dúvidas ou imprensa:
 privacy: Política de privacidade
+flags: Idiomas do jogo
+flags_note: os cinzas estão nos planos
+lang_ready: pronto
+lang_planned: nos planos

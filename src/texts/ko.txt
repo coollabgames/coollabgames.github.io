@@ -63,3 +63,7 @@ lab_text: 첫 스케치, 새로운 소리, 도중에 바뀐 것까지, 게임이
 follow: 작업 소식 보기
 contact: 문의 및 언론:
 privacy: 개인정보처리방침
+flags: 게임 지원 언어
+flags_note: 회색은 지원 예정
+lang_ready: 지원
+lang_planned: 지원 예정

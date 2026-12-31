@@ -63,3 +63,7 @@ lab_text: Wir zeigen laufend, wie sie entstehen: erste Skizzen, neue Klänge und
 follow: Folge unserer Arbeit
 contact: Fragen und Presse:
 privacy: Datenschutzerklärung
+flags: Sprachen im Spiel
+flags_note: graue sind geplant
+lang_ready: fertig
+lang_planned: geplant

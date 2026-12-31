@@ -63,3 +63,7 @@ lab_text: Nasıl ortaya çıktıklarını adım adım paylaşıyoruz: ilk eskizl
 follow: Çalışmalarımızı takip et
 contact: Sorular ve basın:
 privacy: Gizlilik politikası
+flags: Oyunun dilleri
+flags_note: griler planlanıyor
+lang_ready: hazır
+lang_planned: planlanıyor

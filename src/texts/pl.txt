@@ -63,3 +63,7 @@ lab_text: Na bieżąco pokazujemy, jak powstają: pierwsze szkice, nowe dźwięk
 follow: Śledź naszą pracę
 contact: Pytania i prasa:
 privacy: Polityka prywatności
+flags: Języki gry
+flags_note: szare są w planach
+lang_ready: gotowy
+lang_planned: w planach

@@ -63,3 +63,7 @@ lab_text: We share how they come together as we go: first sketches, new sounds, 
 follow: Follow the work
 contact: Questions or press:
 privacy: Privacy policy
+flags: Game languages
+flags_note: gray ones are planned
+lang_ready: ready
+lang_planned: planned
