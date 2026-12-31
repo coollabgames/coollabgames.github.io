@@ -1,0 +1,64 @@
+desc: CoolLab Games 是一家小型独立游戏工作室。在 Google Play 上玩 Tiny Dragons，看看我们接下来要做什么。
+skip: 跳到游戏
+nav_games: 游戏
+nav_studio: 工作室
+nav_follow: 关注我们
+language: 语言
+h1: 一家小工作室的五款游戏
+intro: Tiny Dragons 已在 Google Play 上线，更多游戏正在路上。
+get_td: 在 Google Play 下载 Tiny Dragons
+play: 在 Google Play 下载
+genre_td: 放置成长、合成、休闲
+genre_pf: 解谜
+genre_tt: 潜行、盗宝
+genre_be: 策略
+genre_te: 桌游
+out: 现已推出
+out_long: 2026年9月推出
+testing: 2027年推出
+testing_long: 测试中，2027年推出
+dev: 开发中
+dev_android_long: Android 版开发中
+concept: 构思中
+td_alt: 三条火龙并排：蛋壳里的幼龙、红色的少年龙和金色的传说之龙
+td_lead: 把两条相同的龙放到一起，就会得到更强的下一条。从一颗发光的蛋开始，培育火焰、寒冰、疾风和大地的传说。
+td_text: 共有84条龙等你发现。你不在时它们也会继续赚金币，没有网络也能玩。免费，含广告。
+worlds: 四个世界，四种合成方式
+fire: 火焰
+fire_text: 把龙拖到相同的龙身上。
+ice: 寒冰
+ice_text: 隔着一个空格放两条相同的龙。
+wind: 疾风
+wind_text: 滑动一下，所有的龙同时移动。
+earth: 大地
+earth_text: 转动石板，让相同的龙相遇。
+pf_lead: 每幅画都被冰封住了。叫来小龙，一种颜色一种颜色地融化冰层，看画面慢慢苏醒。
+pf_text: 每条小龙只会融化自己颜色的冰。树枝只有四根，要提前想好。没有计时，也没有生命限制。
+pf_1: 冰封
+pf_2: 融化
+pf_3: 苏醒
+tt_alt: 戴兜帽的哥布林背着满满的袋子踮脚走过金山，身后睡着一条巨大的蓝龙
+tt_lead: 一个哥布林，一个袋子，一座金山。山上的龙睡着了，至少现在是。
+tt_text: 再拿一件，还是带着到手的宝贝离开？
+tt_1: 趁它打呼噜快挖
+tt_2: 它一看过来就别动
+tt_3: 多拿了一枚金币
+be_alt: 金色蜂巢上被工蜂围绕的蜂王
+be_lead: 闪电烧毁了老橡树。大约500只蜜蜂带着一位年迈的蜂王逃了出来，她只剩45天。
+be_text: 培育下一位蜂王，在树洞里重建蜂巢。
+be_watch: 观看开场
+be_hear: 听听6万只蜜蜂
+be_1: 守护蜂王
+be_2: 派出小队采蜜
+be_3: 排好战士阵型
+be_4: 熬过寒冬
+te_alt: 旧欧洲地图上的一台小蒸汽机车，旁边有一杯茶和一盏暖灯
+te_lead: 朋友们围坐在一张温馨的桌子旁，边喝茶边在欧洲各地铺设铁路。
+te_text: 它现在还只是纸上的想法。等有东西可玩时，我们会展示更多。
+logo_alt: CoolLab Games 标志：字母 C 形状的玻璃烧瓶，装满发光的蓝色液体
+lab: 小小的游戏实验室
+lab_lead: CoolLab Games 是一家小型独立工作室。我们制作手机游戏，每一款都有自己的世界和规则。
+lab_text: 我们会随时分享游戏的诞生过程：最初的草图、新的声音，还有一路上的变化。
+follow: 关注我们的进展
+contact: 咨询与媒体：
+privacy: 隐私政策

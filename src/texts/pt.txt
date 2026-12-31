@@ -1,0 +1,64 @@
+desc: CoolLab Games é um pequeno estúdio independente de jogos. Jogue Tiny Dragons no Google Play e veja o que estamos criando.
+skip: Ir para os jogos
+nav_games: Jogos
+nav_studio: Estúdio
+nav_follow: Siga a gente
+language: Idioma
+h1: Cinco jogos de um pequeno estúdio
+intro: Tiny Dragons já está no Google Play. Mais jogos estão a caminho.
+get_td: Baixe Tiny Dragons no Google Play
+play: Baixe no Google Play
+genre_td: Incremental, fusão, casual
+genre_pf: Quebra-cabeça
+genre_tt: Furtividade, roubo
+genre_be: Estratégia
+genre_te: Jogo de tabuleiro
+out: Já disponível
+out_long: Disponível desde setembro de 2026
+testing: Chega em 2027
+testing_long: Em testes, chega em 2027
+dev: Em desenvolvimento
+dev_android_long: Em desenvolvimento para Android
+concept: Em conceito
+td_alt: Três dragões de fogo lado a lado: um filhote na casca, um jovem vermelho e uma lenda dourada
+td_lead: Junte dois dragões iguais e eles viram o próximo, mais forte. Comece com um ovo brilhante e crie lendas do fogo, do gelo, do vento e da terra.
+td_text: São 84 dragões para descobrir. Eles continuam ganhando moedas enquanto você está fora, e dá para jogar sem internet. Grátis, com anúncios.
+worlds: Quatro mundos, quatro jeitos de juntar
+fire: Fogo
+fire_text: Arraste um dragão até outro igual.
+ice: Gelo
+ice_text: Coloque dois iguais com uma casa vazia no meio.
+wind: Vento
+wind_text: Deslize e todos os dragões se movem de uma vez.
+earth: Terra
+earth_text: Gire as lajes de pedra até os iguais se encontrarem.
+pf_lead: Cada quadro está preso no gelo. Chame os pequenos dragões, derreta o gelo cor por cor e veja a imagem despertar.
+pf_text: Cada dragão sopra fogo no gelo da sua cor. São só quatro galhos, então pense à frente. Sem cronômetro e sem vidas.
+pf_1: Congelado
+pf_2: Derretendo
+pf_3: Desperto
+tt_alt: Um goblin encapuzado anda na ponta dos pés sobre um monte de ouro com o saco cheio enquanto um enorme dragão azul dorme atrás dele
+tt_lead: Um goblin, um saco e uma montanha de ouro. O dragão em cima dela está dormindo, por enquanto.
+tt_text: Pegar mais uma coisa ou sair com o que já tem?
+tt_1: Cave enquanto ele ronca
+tt_2: Congele quando ele olhar
+tt_3: Uma moeda a mais
+be_alt: Uma abelha-rainha cercada de operárias em um favo dourado
+be_lead: Um raio queima o velho carvalho. Cerca de 500 abelhas escapam com uma rainha idosa, que só tem mais 45 dias.
+be_text: Crie a próxima rainha e reconstrua a colmeia no oco de uma árvore.
+be_watch: Assistir à abertura
+be_hear: Ouvir 60.000 abelhas
+be_1: Proteja a rainha
+be_2: Envie esquadrões atrás de néctar
+be_3: Posicione suas guerreiras
+be_4: Resista ao inverno
+te_alt: Uma pequena locomotiva a vapor sobre um mapa antigo da Europa, ao lado de uma xícara de chá e um abajur aceso
+te_lead: Amigos constroem ferrovias pela Europa em volta de uma mesa aconchegante, com chá.
+te_text: Ainda é uma ideia no papel. Vamos mostrar mais quando houver algo para jogar.
+logo_alt: O logotipo da CoolLab Games: um frasco de vidro em forma de letra C cheio de líquido azul brilhante
+lab: Um pequeno laboratório de jogos
+lab_lead: A CoolLab Games é um pequeno estúdio independente. Fazemos jogos para celular, e cada um tem seu próprio mundo e suas próprias regras.
+lab_text: Mostramos como eles nascem ao longo do caminho: os primeiros esboços, os sons novos e tudo o que mudou.
+follow: Acompanhe nosso trabalho
+contact: Dúvidas ou imprensa:
+privacy: Política de privacidade

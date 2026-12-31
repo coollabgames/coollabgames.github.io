@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<title>CoolLab Games</title>
+<meta name="claude:search" content="Website of the indie game studio CoolLab Games. It presents five games, Tiny Dragons, Paint with Fire, Tiny Thieves, Bee Empire and Teacup Express, with their status, screenshots and links to Google Play and social channels. Bold slanted panels of game art, a studio landing page or portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{desc}}">
+<meta name="theme-color" content="#00052f">
+<link rel="canonical" href="{{url}}">
+{{alternates}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CoolLab Games">
+<meta property="og:title" content="CoolLab Games">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://coollabgames.github.io/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@CoolLabGames">
+<link rel="icon" type="image/png" sizes="48x48" href="{{root}}assets/icon-48.png">
+<link rel="apple-touch-icon" href="{{root}}assets/icon-180.png">
+<link rel="stylesheet" href="{{root}}assets/site.css">
+</head>
+<body>
+<a class="skip" href="#games">{{skip}}</a>
+
+<header class="top">
+  <a class="brand" href="#top"><img src="{{root}}assets/flask.webp" width="160" height="180" alt="">CoolLab Games</a>
+  <nav aria-label="{{nav_games}}">
+    <a href="#games">{{nav_games}}</a>
+    <a href="#studio">{{nav_studio}}</a>
+    <a href="#follow">{{nav_follow}}</a>
+  </nav>
+  <details class="langs"><summary><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c6 6 6 14 0 20M12 2c-6 6-6 14 0 20"/></svg><span class="sr">{{language}}: </span>{{name}}</summary><ul>{{languages}}</ul></details>
+</header>
+
+<main id="top">
+  <div class="intro">
+    <div>
+      <h1>{{h1}}</h1>
+      <p>{{intro}}</p>
+    </div>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.tinydragons.game">{{get_td}}</a>
+  </div>
+
+  <div class="panels" id="games">
+    <a class="p-dragons" href="#tiny-dragons"><img class="art" src="{{root}}assets/dragons.webp" alt="" fetchpriority="high"><span><img src="{{root}}assets/logo-dragons.webp" alt="Tiny Dragons"><b>{{status:tiny-dragons}}</b></span></a>
+    <a class="p-fire" href="#paint-with-fire"><img class="art" src="{{root}}assets/fire.webp" alt=""><span><img src="{{root}}assets/logo-fire.webp" alt="Tiny Dragons: Paint with Fire"><b>{{status:paint-with-fire}}</b></span></a>
+    <a class="p-thieves" href="#tiny-thieves"><img class="art" src="{{root}}assets/thieves.webp" alt=""><span><img src="{{root}}assets/logo-thieves.webp" alt="Tiny Thieves"><b>{{status:tiny-thieves}}</b></span></a>
+    <a class="p-bees" href="#bee-empire"><img class="art" src="{{root}}assets/bees.webp" alt=""><span><img src="{{root}}assets/logo-bees.webp" alt="Bee Empire"><b>{{status:bee-empire}}</b></span></a>
+    <a class="p-teacup" href="#teacup-express"><img class="art" src="{{root}}assets/teacup.webp" alt=""><span><strong>Teacup Express</strong><b>{{status:teacup-express}}</b></span></a>
+  </div>
+
+  <section class="dragons" id="tiny-dragons">
+    <img class="scene" src="{{root}}assets/dragons.webp" width="2160" height="1040" alt="{{td_alt}}" loading="lazy">
+    <div class="wrap">
+      <div class="copy">
+        <h2><img src="{{root}}assets/logo-dragons.webp" width="900" height="398" alt="Tiny Dragons"></h2>
+        <p class="facts"><span>{{genre_td}}</span>{{badge:tiny-dragons}}</p>
+        <p class="lead">{{td_lead}}</p>
+        <p>{{td_text}}</p>{{store:tiny-dragons}}
+      </div>
+      <h3>{{worlds}}</h3>
+      <ul class="worlds">
+        <li><img src="{{root}}assets/world-fire.webp" width="600" height="1200" alt="" loading="lazy"><h4>{{fire}}</h4><p>{{fire_text}}</p></li>
+        <li><img src="{{root}}assets/world-ice.webp" width="600" height="1200" alt="" loading="lazy"><h4>{{ice}}</h4><p>{{ice_text}}</p></li>
+        <li><img src="{{root}}assets/world-wind.webp" width="600" height="1200" alt="" loading="lazy"><h4>{{wind}}</h4><p>{{wind_text}}</p></li>
+        <li><img src="{{root}}assets/world-earth.webp" width="600" height="1200" alt="" loading="lazy"><h4>{{earth}}</h4><p>{{earth_text}}</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="fire" id="paint-with-fire">
+    <div class="wrap">
+      <div class="copy">
+        <h2><img src="{{root}}assets/logo-fire.webp" width="900" height="377" alt="Tiny Dragons: Paint with Fire" loading="lazy"></h2>
+        <p class="facts"><span>{{genre_pf}}</span>{{badge:paint-with-fire}}</p>
+        <p class="lead">{{pf_lead}}</p>
+        <p>{{pf_text}}</p>{{store:paint-with-fire}}
+      </div>
+      <ol class="melt">
+        <li><img src="{{root}}assets/paint-1.webp" width="600" height="1067" alt="" loading="lazy"><p>{{pf_1}}</p></li>
+        <li><img src="{{root}}assets/paint-2.webp" width="600" height="1067" alt="" loading="lazy"><p>{{pf_2}}</p></li>
+        <li><img src="{{root}}assets/paint-3.webp" width="600" height="1067" alt="" loading="lazy"><p>{{pf_3}}</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="side thieves" id="tiny-thieves">
+    <img class="scene" src="{{root}}assets/thieves.webp" width="1150" height="1040" alt="{{tt_alt}}" loading="lazy">
+    <div class="wrap"><div class="copy">
+      <h2><img src="{{root}}assets/logo-thieves.webp" width="494" height="233" alt="Tiny Thieves" loading="lazy"></h2>
+      <p class="facts"><span>{{genre_tt}}</span>{{badge:tiny-thieves}}</p>
+      <p class="lead">{{tt_lead}}</p>
+      <p>{{tt_text}}</p>{{store:tiny-thieves}}
+    </div></div>
+  </section>
+
+  <section class="side flip bees" id="bee-empire">
+    <img class="scene" src="{{root}}assets/bees.webp" width="1180" height="920" alt="{{be_alt}}" loading="lazy">
+    <div class="wrap"><div class="copy">
+      <h2><img src="{{root}}assets/logo-bees.webp" width="800" height="506" alt="Bee Empire" loading="lazy"></h2>
+      <p class="facts"><span>{{genre_be}}</span>{{badge:bee-empire}}</p>
+      <p class="lead">{{be_lead}}</p>
+      <p>{{be_text}}</p>
+      <p class="links"><a class="btn" href="https://www.youtube.com/watchgto">{{be_watch}}</a><a href="https://www.youtube.com/watch36A">{{be_hear}}</a></p>{{store:bee-empire}}
+    </div>
+    <ul class="shots four">
+      <li><img src="{{root}}assets/bees-queen.webp" width="600" height="1067" alt="" loading="lazy"><h3>{{be_1}}</h3></li>
+      <li><img src="{{root}}assets/bees-map.webp" width="600" height="1067" alt="" loading="lazy"><h3>{{be_2}}</h3></li>
+      <li><img src="{{root}}assets/bees-warriors.webp" width="600" height="1067" alt="" loading="lazy"><h3>{{be_3}}</h3></li>
+      <li><img src="{{root}}assets/bees-winter.webp" width="600" height="1067" alt="" loading="lazy"><h3>{{be_4}}</h3></li>
+    </ul></div>
+  </section>
+
+  <section class="side teacup" id="teacup-express">
+    <img class="scene" src="{{root}}assets/teacup.webp" width="1180" height="856" alt="{{te_alt}}" loading="lazy">
+    <div class="wrap"><div class="copy">
+      <h2>Teacup Express</h2>
+      <p class="facts"><span>{{genre_te}}</span>{{badge:teacup-express}}</p>
+      <p class="lead">{{te_lead}}</p>
+      <p>{{te_text}}</p>{{store:teacup-express}}
+    </div></div>
+  </section>
+
+  <section class="studio" id="studio">
+    <div class="wrap">
+      <img src="{{root}}assets/studio.webp" width="900" height="900" alt="{{logo_alt}}" loading="lazy">
+      <div class="copy">
+        <h2>{{lab}}</h2>
+        <p class="lead">{{lab_lead}}</p>
+        <p>{{lab_text}}</p>
+        <h3 id="follow">{{follow}}</h3>
+        <ul class="social">
+          <li><a href="https://play.google.com/store/apps/developer?id=CoolLab+Games" title="Google Play"><img src="{{root}}assets/icons/google-play.svg" width="34" height="34" alt="Google Play"></a></li>
+          <li><a href="https://www.youtube.com/@coollabgames" title="YouTube"><img src="{{root}}assets/icons/youtube.svg" width="34" height="34" alt="YouTube"></a></li>
+          <li><a href="https://www.tiktok.com/@coollabgames" title="TikTok"><img src="{{root}}assets/icons/tiktok.svg" width="34" height="34" alt="TikTok"></a></li>
+          <li><a href="https://www.instagram.com/coollabgames/" title="Instagram"><img src="{{root}}assets/icons/instagram.svg" width="34" height="34" alt="Instagram"></a></li>
+          <li><a href="https://x.com/CoolLabGames" title="X"><img src="{{root}}assets/icons/x.svg" width="34" height="34" alt="X"></a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61598043281464" title="Facebook"><img src="{{root}}assets/icons/facebook.svg" width="34" height="34" alt="Facebook"></a></li>
+        </ul>
+        <p>{{contact}} <a dir="ltr" href="mailto:coollabgames@gmail.com">coollabgames@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© CoolLab Games</span>
+  <a href="https://coollabgames.github.io/privacy/">Tiny Dragons: {{privacy}}</a>
+  <a href="https://coollabgames.github.io/paint-with-fire/privacy/">Paint with Fire: {{privacy}}</a>
+</footer>
+<script>
+document.addEventListener("click",e=>document.querySelectorAll(".langs[open]").forEach(d=>d.contains(e.target)||(d.open=false)));
+document.addEventListener("keydown",e=>{const d=document.querySelector(".langs[open]");if(e.key=="Escape"&&d){d.open=false;d.firstElementChild.focus()}});
+</script>
+</body>
+</html>

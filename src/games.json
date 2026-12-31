@@ -1,0 +1,21 @@
+{
+  "tiny-dragons": {
+    "status": "out",
+    "long": "out_long",
+    "play": "https://play.google.com/store/apps/details?id=com.tinydragons.game"
+  },
+  "paint-with-fire": {
+    "status": "testing",
+    "long": "testing_long"
+  },
+  "tiny-thieves": {
+    "status": "dev"
+  },
+  "bee-empire": {
+    "status": "dev",
+    "long": "dev_android_long"
+  },
+  "teacup-express": {
+    "status": "concept"
+  }
+}

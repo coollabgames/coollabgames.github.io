@@ -1,0 +1,64 @@
+desc: CoolLab Games ist ein kleines Indie-Spielestudio. Spiel Tiny Dragons bei Google Play und sieh dir an, woran wir gerade arbeiten.
+skip: Zu den Spielen
+nav_games: Spiele
+nav_studio: Studio
+nav_follow: Folge uns
+language: Sprache
+h1: Fünf Spiele aus einem kleinen Studio
+intro: Tiny Dragons gibt es jetzt bei Google Play. Weitere Spiele sind unterwegs.
+get_td: Tiny Dragons bei Google Play holen
+play: Bei Google Play holen
+genre_td: Incremental, Merge, Casual
+genre_pf: Puzzle
+genre_tt: Schleichen, Raubzug
+genre_be: Strategie
+genre_te: Brettspiel
+out: Jetzt erhältlich
+out_long: Erhältlich seit September 2026
+testing: Erscheint 2027
+testing_long: Im Test, erscheint 2027
+dev: In Entwicklung
+dev_android_long: In Entwicklung für Android
+concept: Konzept
+td_alt: Drei Feuerdrachen nebeneinander: ein Küken in der Eierschale, ein roter Jungdrache und eine goldene Legende
+td_lead: Verschmilz zwei gleiche Drachen, und es entsteht der nächste, stärkere. Beginne mit einem leuchtenden Ei und zieh Legenden aus Feuer, Eis, Wind und Erde groß.
+td_text: 84 Drachen warten auf dich. Sie verdienen weiter Münzen, während du weg bist, und du kannst ohne Internet spielen. Kostenlos, mit Werbung.
+worlds: Vier Welten, vier Arten zu verschmelzen
+fire: Feuer
+fire_text: Zieh einen Drachen auf einen gleichen.
+ice: Eis
+ice_text: Lass zwischen zwei gleichen ein Feld frei.
+wind: Wind
+wind_text: Wisch, und alle Drachen bewegen sich auf einmal.
+earth: Erde
+earth_text: Dreh Steinplatten, bis sich zwei gleiche treffen.
+pf_lead: Jedes Bild ist im Eis gefangen. Ruf die kleinen Drachen, schmilz das Eis Farbe für Farbe und sieh zu, wie das Bild erwacht.
+pf_text: Jeder Drache speit Feuer auf das Eis seiner Farbe. Es gibt nur vier Äste, also denk voraus. Keine Timer, keine Leben.
+pf_1: Gefroren
+pf_2: Es taut
+pf_3: Erwacht
+tt_alt: Ein Goblin mit Kapuze schleicht mit vollem Sack über einen Goldberg, hinter ihm schläft ein riesiger blauer Drache
+tt_lead: Ein Goblin, ein Sack und ein Berg aus Gold. Der Drache darauf schläft. Noch.
+tt_text: Nimmst du noch ein Stück mit oder gehst du mit dem, was du hast?
+tt_1: Grab, solange er schnarcht
+tt_2: Erstarre, wenn er schaut
+tt_3: Eine Münze zu viel
+be_alt: Eine Bienenkönigin umringt von Arbeiterinnen auf goldenen Waben
+be_lead: Ein Blitz brennt die alte Eiche nieder. Rund 500 Bienen entkommen mit einer alten Königin, der noch 45 Tage bleiben.
+be_text: Zieh die nächste Königin heran und bau den Stock in einem hohlen Baum wieder auf.
+be_watch: Intro ansehen
+be_hear: 60.000 Bienen anhören
+be_1: Beschütze die Königin
+be_2: Schick Trupps nach Nektar
+be_3: Stell deine Kriegerinnen auf
+be_4: Übersteh den Winter
+te_alt: Eine kleine Dampflok auf einer alten Europakarte, daneben eine Tasse Tee und eine warme Lampe
+te_lead: Freunde bauen an einem gemütlichen Tisch Bahnstrecken quer durch Europa, bei einer Tasse Tee.
+te_text: Noch ist es eine Idee auf Papier. Wir zeigen mehr, sobald es etwas zu spielen gibt.
+logo_alt: Das Logo von CoolLab Games: ein Glaskolben in Form des Buchstabens C mit leuchtend blauer Flüssigkeit
+lab: Ein kleines Labor für Spiele
+lab_lead: CoolLab Games ist ein kleines Indie-Studio. Wir machen Handyspiele, und jedes hat seine eigene Welt und eigene Regeln.
+lab_text: Wir zeigen laufend, wie sie entstehen: erste Skizzen, neue Klänge und alles, was sich unterwegs verändert hat.
+follow: Folge unserer Arbeit
+contact: Fragen und Presse:
+privacy: Datenschutzerklärung

@@ -1,0 +1,64 @@
+desc: CoolLab Games to małe niezależne studio gier. Zagraj w Tiny Dragons w Google Play i zobacz, nad czym pracujemy.
+skip: Przejdź do gier
+nav_games: Gry
+nav_studio: Studio
+nav_follow: Obserwuj nas
+language: Język
+h1: Pięć gier z jednego małego studia
+intro: Tiny Dragons jest już w Google Play. Kolejne gry są w drodze.
+get_td: Pobierz Tiny Dragons z Google Play
+play: Pobierz z Google Play
+genre_td: Inkrementalna, łączenie, casual
+genre_pf: Łamigłówka
+genre_tt: Skradanka, skok
+genre_be: Strategia
+genre_te: Gra planszowa
+out: Już dostępna
+out_long: Dostępna od września 2026
+testing: Premiera w 2027
+testing_long: W testach, premiera w 2027
+dev: W produkcji
+dev_android_long: W produkcji na Androida
+concept: Koncepcja
+td_alt: Trzy ogniste smoki obok siebie: maluch w skorupce, czerwony młodzik i złota legenda
+td_lead: Połącz dwa takie same smoki, a powstanie następny, silniejszy. Zacznij od świecącego jaja i wychowaj legendy ognia, lodu, wiatru i ziemi.
+td_text: Do odkrycia są 84 smoki. Zarabiają monety także wtedy, gdy cię nie ma, a grać można bez internetu. Za darmo, z reklamami.
+worlds: Cztery światy, cztery sposoby łączenia
+fire: Ogień
+fire_text: Przeciągnij smoka na takiego samego.
+ice: Lód
+ice_text: Zostaw puste pole między dwoma takimi samymi.
+wind: Wiatr
+wind_text: Przesuń palcem, a ruszą wszystkie smoki naraz.
+earth: Ziemia
+earth_text: Obracaj kamienne płyty, aż para się spotka.
+pf_lead: Każdy obraz jest uwięziony w lodzie. Zawołaj małe smoki, roztop lód kolor po kolorze i zobacz, jak obraz się budzi.
+pf_text: Każdy smok zieje ogniem na lód w swoim kolorze. Są tylko cztery gałęzie, więc myśl z wyprzedzeniem. Bez limitów czasu i bez żyć.
+pf_1: Zamarznięty
+pf_2: Topnieje
+pf_3: Obudzony
+tt_alt: Goblin w kapturze skrada się po górze złota z pełnym workiem, a za nim śpi ogromny niebieski smok
+tt_lead: Jeden goblin, jeden worek i góra złota. Smok na jej szczycie śpi. Na razie.
+tt_text: Wziąć jeszcze jedną rzecz czy wyjść z tym, co już masz?
+tt_1: Kop, póki chrapie
+tt_2: Zastygnij, gdy patrzy
+tt_3: O jedną monetę za dużo
+be_alt: Królowa pszczół otoczona robotnicami na złotych plastrach
+be_lead: Piorun spala stary dąb. Około 500 pszczół ucieka ze starą królową, której zostało 45 dni.
+be_text: Wychowaj następną królową i odbuduj ul w dziupli.
+be_watch: Zobacz wstęp
+be_hear: Posłuchaj 60 000 pszczół
+be_1: Chroń królową
+be_2: Wysyłaj oddziały po nektar
+be_3: Ustaw szyk wojowniczek
+be_4: Przetrwaj zimę
+te_alt: Mały parowóz na starej mapie Europy, obok filiżanka herbaty i ciepła lampa
+te_lead: Przyjaciele budują linie kolejowe przez Europę przy jednym przytulnym stole, z herbatą.
+te_text: To wciąż pomysł na papierze. Pokażemy więcej, gdy będzie w co zagrać.
+logo_alt: Logo CoolLab Games: szklana kolba w kształcie litery C pełna świecącego niebieskiego płynu
+lab: Małe laboratorium gier
+lab_lead: CoolLab Games to małe niezależne studio. Robimy gry mobilne, a każda ma własny świat i własne zasady.
+lab_text: Na bieżąco pokazujemy, jak powstają: pierwsze szkice, nowe dźwięki i to, co zmieniło się po drodze.
+follow: Śledź naszą pracę
+contact: Pytania i prasa:
+privacy: Polityka prywatności

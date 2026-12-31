@@ -1,0 +1,64 @@
+desc: CoolLab Games is a tiny indie game studio. Play Tiny Dragons on Google Play and see what we are making next.
+skip: Skip to the games
+nav_games: Games
+nav_studio: Studio
+nav_follow: Follow us
+language: Language
+h1: Five games from one tiny studio
+intro: Tiny Dragons is out now on Google Play. More games are on the way.
+get_td: Get Tiny Dragons on Google Play
+play: Get it on Google Play
+genre_td: Incremental, Merge, Casual
+genre_pf: Puzzle
+genre_tt: Stealth, Heist
+genre_be: Strategy
+genre_te: Board game
+out: Out now
+out_long: Out now, September 2026
+testing: Coming 2027
+testing_long: In testing, coming 2027
+dev: In development
+dev_android_long: In development for Android
+concept: In concept
+td_alt: Three fire dragons side by side: a hatchling in its shell, a red youngster and a golden legend
+td_lead: Drag two matching dragons together and they become the next, stronger one. Start with a glowing egg and raise legends of fire, ice, wind and earth.
+td_text: There are 84 dragons to discover. They keep earning coins while you are away, and you can play without internet. Free to play, with ads.
+worlds: Four worlds, four ways to merge
+fire: Fire
+fire_text: Drag a dragon onto its twin.
+ice: Ice
+ice_text: Place twins across an empty cell.
+wind: Wind
+wind_text: Swipe, and every dragon moves at once.
+earth: Earth
+earth_text: Turn stone slabs until twins meet.
+pf_lead: Every painting is locked in ice. Send in the tiny dragons, melt it color by color and watch the picture wake up.
+pf_text: Each dragon breathes fire at the ice of its own color. There are only four branches to land on, so think ahead. No timers and no lives.
+pf_1: Frozen
+pf_2: Melting
+pf_3: Awake
+tt_alt: A hooded goblin tiptoes over a hill of gold with a full sack while a huge blue dragon sleeps behind it
+tt_lead: One goblin, one sack and a mountain of gold. The dragon on top of it is asleep, for now.
+tt_text: Take one more thing, or leave with what you have?
+tt_1: Dig while it snores
+tt_2: Freeze when it looks
+tt_3: One coin too many
+be_alt: A queen bee surrounded by workers on golden honeycomb
+be_lead: Lightning burns down the old oak. About 500 bees escape with one old queen, and she has 45 days left.
+be_text: Raise the next queen and rebuild the hive in a hollow tree.
+be_watch: Watch the opening
+be_hear: Hear 60,000 bees
+be_1: Keep the queen safe
+be_2: Send squads for nectar
+be_3: Line up your warriors
+be_4: Sit out the winter
+te_alt: A small steam engine on an old map of Europe, beside a cup of tea and a warm lamp
+te_lead: Friends lay railways across Europe around one cozy table, with tea.
+te_text: It is still an idea on paper. We will show more once there is something to play.
+logo_alt: The CoolLab Games logo: a glass flask shaped like the letter C, full of glowing blue liquid
+lab: A tiny lab for games
+lab_lead: CoolLab Games is a tiny indie studio. We make mobile games, and each one gets a world and rules of its own.
+lab_text: We share how they come together as we go: first sketches, new sounds, things that changed along the way.
+follow: Follow the work
+contact: Questions or press:
+privacy: Privacy policy

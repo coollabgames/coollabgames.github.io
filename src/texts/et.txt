@@ -1,0 +1,64 @@
+desc: CoolLab Games on väike sõltumatu mängustuudio. Mängi Tiny Dragonsit Google Plays ja vaata, mida me järgmiseks teeme.
+skip: Mängude juurde
+nav_games: Mängud
+nav_studio: Stuudio
+nav_follow: Jälgi meid
+language: Keel
+h1: Viis mängu ühelt väikeselt stuudiolt
+intro: Tiny Dragons on juba Google Plays. Uued mängud on tulekul.
+get_td: Laadi Tiny Dragons Google Playst
+play: Laadi Google Playst
+genre_td: Kasvumäng, liitmine, vaba aeg
+genre_pf: Mõistatusmäng
+genre_tt: Hiilimine, vargus
+genre_be: Strateegia
+genre_te: Lauamäng
+out: Juba väljas
+out_long: Ilmus septembris 2026
+testing: Tulekul 2027
+testing_long: Testimisel, ilmub 2027
+dev: Arendamisel
+dev_android_long: Arendamisel Androidile
+concept: Idee
+td_alt: Kolm tuledraakonit kõrvuti: munakoores beebi, punane nooruk ja kuldne legend
+td_lead: Pane kokku kaks ühesugust draakonit ja neist saab järgmine, tugevam. Alusta helendavast munast ja kasvata tule, jää, tuule ja maa legende.
+td_text: Avastada on 84 draakonit. Nad teenivad münte ka siis, kui sind pole, ja mängida saab internetita. Tasuta, reklaamidega.
+worlds: Neli maailma, neli viisi liita
+fire: Tuli
+fire_text: Lohista draakon samasuguse peale.
+ice: Jää
+ice_text: Jäta kahe ühesuguse vahele tühi ruut.
+wind: Tuul
+wind_text: Tõmba, ja kõik draakonid liiguvad korraga.
+earth: Maa
+earth_text: Pööra kiviplaate, kuni paar kohtub.
+pf_lead: Iga maal on jää sees. Kutsu väikesed draakonid appi, sulata jää värv värvi haaval ja vaata, kuidas pilt ärkab.
+pf_text: Iga draakon sulatab oma värvi jääd. Oksi on ainult neli, seega mõtle ette. Ei taimereid ega elusid.
+pf_1: Jääs
+pf_2: Sulab
+pf_3: Ärkas
+tt_alt: Kapuutsiga goblin hiilib täis kotiga üle kullamäe, tema taga magab hiiglaslik sinine draakon
+tt_lead: Üks goblin, üks kott ja mägi kulda. Draakon selle otsas magab. Esialgu.
+tt_text: Kas võtta veel üks asi või lahkuda sellega, mis käes?
+tt_1: Kaeva, kuni ta norskab
+tt_2: Tardu, kui ta vaatab
+tt_3: Üks münt liiga palju
+be_alt: Mesilasema töömesilaste keskel kuldsetel kärgedel
+be_lead: Välk põletab vana tamme maha. Umbes 500 mesilast pääseb koos vana mesilasemaga, kellel on jäänud 45 päeva.
+be_text: Kasvata uus mesilasema ja ehita taru puuõõnes uuesti üles.
+be_watch: Vaata sissejuhatust
+be_hear: Kuula 60 000 mesilast
+be_1: Hoia mesilasema
+be_2: Saada salgad nektari järele
+be_3: Sea sõdalased rivvi
+be_4: Ela talv üle
+te_alt: Väike auruvedur vanal Euroopa kaardil, kõrval teetass ja soe lamp
+te_lead: Sõbrad ehitavad raudteid üle Euroopa ühe hubase laua taga, tee kõrvale.
+te_text: Praegu on see idee paberil. Näitame rohkem, kui on midagi mängida.
+logo_alt: CoolLab Gamesi logo: C-tähe kujuline klaaskolb helendava sinise vedelikuga
+lab: Väike mängulabor
+lab_lead: CoolLab Games on väike sõltumatu stuudio. Teeme mobiilimänge ja igal neist on oma maailm ja omad reeglid.
+lab_text: Näitame jooksvalt, kuidas need sünnivad: esimesed visandid, uued helid ja kõik, mis tee peal muutus.
+follow: Jälgi meie tööd
+contact: Küsimused ja press:
+privacy: Privaatsuspoliitika

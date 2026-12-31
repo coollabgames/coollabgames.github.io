@@ -1,0 +1,64 @@
+desc: CoolLab Games è un piccolo studio indipendente di videogiochi. Gioca a Tiny Dragons su Google Play e scopri a cosa stiamo lavorando.
+skip: Vai ai giochi
+nav_games: Giochi
+nav_studio: Studio
+nav_follow: Seguici
+language: Lingua
+h1: Cinque giochi da un piccolo studio
+intro: Tiny Dragons è già su Google Play. Altri giochi sono in arrivo.
+get_td: Scarica Tiny Dragons da Google Play
+play: Scarica da Google Play
+genre_td: Incrementale, fusione, casual
+genre_pf: Rompicapo
+genre_tt: Furtività, furto
+genre_be: Strategia
+genre_te: Gioco da tavolo
+out: Già disponibile
+out_long: Disponibile da settembre 2026
+testing: In arrivo nel 2027
+testing_long: In prova, in arrivo nel 2027
+dev: In sviluppo
+dev_android_long: In sviluppo per Android
+concept: Idea iniziale
+td_alt: Tre draghi di fuoco fianco a fianco: un cucciolo nel guscio, un giovane rosso e una leggenda dorata
+td_lead: Unisci due draghi uguali e diventeranno il successivo, più forte. Parti da un uovo luminoso e cresci leggende di fuoco, ghiaccio, vento e terra.
+td_text: Ci sono 84 draghi da scoprire. Continuano a guadagnare monete mentre non ci sei e puoi giocare senza internet. Gratis, con pubblicità.
+worlds: Quattro mondi, quattro modi di unire
+fire: Fuoco
+fire_text: Trascina un drago su uno uguale.
+ice: Ghiaccio
+ice_text: Lascia una casella vuota tra due draghi uguali.
+wind: Vento
+wind_text: Scorri e tutti i draghi si muovono insieme.
+earth: Terra
+earth_text: Ruota le lastre finché due uguali si incontrano.
+pf_lead: Ogni quadro è prigioniero del ghiaccio. Chiama i piccoli draghi, sciogli il ghiaccio colore dopo colore e guarda l'immagine risvegliarsi.
+pf_text: Ogni drago soffia fuoco sul ghiaccio del suo colore. I rami sono solo quattro, quindi pensa in anticipo. Niente timer e niente vite.
+pf_1: Ghiacciato
+pf_2: Si scioglie
+pf_3: Sveglio
+tt_alt: Un goblin incappucciato cammina in punta di piedi su una collina d'oro con il sacco pieno, mentre un enorme drago blu dorme alle sue spalle
+tt_lead: Un goblin, un sacco e una montagna d'oro. Il drago che ci sta sopra dorme, per ora.
+tt_text: Prendi ancora una cosa o te ne vai con quello che hai?
+tt_1: Scava mentre russa
+tt_2: Fermo quando guarda
+tt_3: Una moneta di troppo
+be_alt: Un'ape regina circondata dalle operaie su un favo dorato
+be_lead: Un fulmine brucia la vecchia quercia. Circa 500 api si salvano con una regina anziana, a cui restano 45 giorni.
+be_text: Alleva la prossima regina e ricostruisci l'alveare nella cavità di un albero.
+be_watch: Guarda l'introduzione
+be_hear: Ascolta 60.000 api
+be_1: Proteggi la regina
+be_2: Manda squadre a cercare nettare
+be_3: Schiera le tue guerriere
+be_4: Supera l'inverno
+te_alt: Una piccola locomotiva a vapore su una vecchia mappa dell'Europa, accanto a una tazza di tè e a una lampada calda
+te_lead: Un gruppo di amici posa ferrovie in tutta Europa attorno a un tavolo accogliente, con il tè.
+te_text: Per ora è un'idea sulla carta. Mostreremo di più quando ci sarà qualcosa da giocare.
+logo_alt: Il logo di CoolLab Games: un'ampolla di vetro a forma di lettera C piena di liquido blu luminoso
+lab: Un piccolo laboratorio di giochi
+lab_lead: CoolLab Games è un piccolo studio indipendente. Creiamo giochi per cellulare, ognuno con il suo mondo e le sue regole.
+lab_text: Raccontiamo come nascono, passo dopo passo: i primi schizzi, i nuovi suoni, le cose cambiate lungo la strada.
+follow: Segui il nostro lavoro
+contact: Domande o stampa:
+privacy: Informativa sulla privacy

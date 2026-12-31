@@ -1,0 +1,64 @@
+desc: CoolLab Games küçük, bağımsız bir oyun stüdyosu. Tiny Dragons'ı Google Play'de oyna ve sırada ne olduğunu gör.
+skip: Oyunlara geç
+nav_games: Oyunlar
+nav_studio: Stüdyo
+nav_follow: Bizi takip et
+language: Dil
+h1: Küçük bir stüdyodan beş oyun
+intro: Tiny Dragons şimdi Google Play'de. Yeni oyunlar da yolda.
+get_td: Tiny Dragons'ı Google Play'den indir
+play: Google Play'den indir
+genre_td: Artımlı, birleştirme, gündelik
+genre_pf: Bulmaca
+genre_tt: Gizlilik, soygun
+genre_be: Strateji
+genre_te: Masa oyunu
+out: Şimdi yayında
+out_long: Eylül 2026'dan beri yayında
+testing: 2027'de geliyor
+testing_long: Test aşamasında, 2027'de geliyor
+dev: Geliştiriliyor
+dev_android_long: Android için geliştiriliyor
+concept: Fikir aşamasında
+td_alt: Yan yana üç ateş ejderhası: kabuğunda bir yavru, kırmızı bir genç ve altın bir efsane
+td_lead: Aynı iki ejderhayı birleştir, bir sonraki daha güçlü ejderha ortaya çıksın. Parlayan bir yumurtayla başla; ateşin, buzun, rüzgârın ve toprağın efsanelerini büyüt.
+td_text: Keşfedilecek 84 ejderha var. Sen yokken de altın kazanırlar ve internetsiz oynayabilirsin. Ücretsiz, reklamlı.
+worlds: Dört dünya, dört birleştirme yolu
+fire: Ateş
+fire_text: Ejderhayı eşinin üzerine sürükle.
+ice: Buz
+ice_text: İki eşin arasında boş bir kare bırak.
+wind: Rüzgâr
+wind_text: Kaydır, tüm ejderhalar aynı anda hareket etsin.
+earth: Toprak
+earth_text: Eşler buluşana kadar taş levhaları çevir.
+pf_lead: Her tablo buzun içinde. Minik ejderhaları çağır, buzu renk renk erit ve resmin uyanışını izle.
+pf_text: Her ejderha kendi rengindeki buza ateş üfler. Yalnızca dört dal var, bu yüzden önceden düşün. Süre yok, can yok.
+pf_1: Donmuş
+pf_2: Eriyor
+pf_3: Uyandı
+tt_alt: Kapüşonlu bir goblin dolu çuvalıyla altın tepesinde parmak uçlarında yürüyor, arkasında dev bir mavi ejderha uyuyor
+tt_lead: Bir goblin, bir çuval ve bir altın dağı. Üstündeki ejderha uyuyor, şimdilik.
+tt_text: Bir parça daha mı alırsın, yoksa elindekiyle mi gidersin?
+tt_1: O horlarken kaz
+tt_2: Bakınca donakal
+tt_3: Bir altın fazla
+be_alt: Altın renkli peteklerin üzerinde işçi arılarla çevrili bir kraliçe arı
+be_lead: Yıldırım yaşlı meşeyi yakar. Yaklaşık 500 arı, 45 günü kalan yaşlı bir kraliçeyle kaçar.
+be_text: Sıradaki kraliçeyi yetiştir ve kovanı bir ağaç kovuğunda yeniden kur.
+be_watch: Açılışı izle
+be_hear: 60.000 arıyı dinle
+be_1: Kraliçeyi koru
+be_2: Nektar için ekipler gönder
+be_3: Savaşçılarını diz
+be_4: Kışı atlat
+te_alt: Eski bir Avrupa haritasının üzerinde küçük bir buharlı lokomotif, yanında bir fincan çay ve sıcak ışıklı bir lamba
+te_lead: Arkadaşlar rahat bir masanın etrafında, çay eşliğinde Avrupa'yı demiryollarıyla donatıyor.
+te_text: Şimdilik kâğıt üzerinde bir fikir. Oynanacak bir şey olunca daha fazlasını göstereceğiz.
+logo_alt: CoolLab Games logosu: C harfi biçiminde, parlayan mavi sıvıyla dolu bir cam şişe
+lab: Oyunlar için küçük bir laboratuvar
+lab_lead: CoolLab Games küçük, bağımsız bir stüdyo. Mobil oyunlar yapıyoruz ve her birinin kendi dünyası, kendi kuralları var.
+lab_text: Nasıl ortaya çıktıklarını adım adım paylaşıyoruz: ilk eskizler, yeni sesler ve yol boyunca değişenler.
+follow: Çalışmalarımızı takip et
+contact: Sorular ve basın:
+privacy: Gizlilik politikası
