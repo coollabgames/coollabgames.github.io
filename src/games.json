@@ -3,7 +3,7 @@
     "status": "out",
     "long": "out_long",
     "play": "https://play.google.com/store/apps/details?id=com.tinydragons.game",
-    "languages": ["en", "ru"]
+    "languages": ["ar", "zh", "en", "et", "fr", "de", "ja", "ko", "pt", "ru", "es"]
   },
   "paint-with-fire": {
     "status": "testing",
