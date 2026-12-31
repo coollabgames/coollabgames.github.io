@@ -1,5 +1,5 @@
-@font-face{font-family:Fredoka;src:url(fredoka.woff2) format("woff2");font-weight:300 700;font-display:swap}
-@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Fredoka;src:url(fredoka.woff2?v=86313f9d) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree.woff2?v=85d7f36b) format("woff2");font-weight:300 900;font-display:swap}
 
 :root{--navy:#00052f;--seam:clamp(20px,4vw,64px);--gut:max(5vw,18px);--accent:#7fd4ff}
 *{box-sizing:border-box;min-width:0}
@@ -19,6 +19,7 @@ a{color:inherit;text-underline-offset:4px}
 .wrap{width:100%;max-width:1240px;margin:auto;position:relative}
 
 /* First screen */
+.top,.intro,footer{--gut:max(5vw,18px,(100vw - 1240px)/2)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:14px var(--gut)}
 .brand{display:flex;align-items:center;gap:10px;font-size:23px;text-decoration:none;color:#a9d9ff}
 .brand img{height:46px;width:auto}
@@ -26,7 +27,7 @@ nav{display:flex;gap:clamp(16px,3vw,34px)}
 nav a{padding:10px 0;text-decoration:none;font-weight:600}
 nav a:hover{text-decoration:underline}
 main{overflow-x:clip}
-.intro{padding:clamp(14px,2.4vw,34px) var(--gut) clamp(22px,3vw,40px);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 48px}
+.intro{padding:clamp(14px,2.4vw,34px) var(--gut) clamp(22px,3vw,40px);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
 .intro h1+p{margin-top:12px}
 .intro .btn{background:#ffb52e;color:#2b0d00}
 .intro p{font-size:clamp(17px,1.5vw,20px);padding-bottom:6px;text-wrap:balance}
@@ -130,3 +131,4 @@ footer span{margin-right:auto}
 }
 @media(max-width:480px){.brand{font-size:20px}nav{width:100%;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){html{overflow-x:clip;scroll-behavior:auto}*{transition:none!important}}
+@media(min-width:1600px){.side{--h:860px}.side .scene{width:min(64%,1240px);object-position:50% 40%}}
